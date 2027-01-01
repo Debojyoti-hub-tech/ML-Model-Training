@@ -1,111 +1,82 @@
 # ML Model Training
 
-A hands-on collection of machine learning experiments using real-world datasets. This repository documents my learning journey through exploratory data analysis (EDA), data cleaning, feature engineering, preprocessing, and regression model training.
+A collection of hands-on Jupyter notebooks covering exploratory data analysis, data cleaning, feature preprocessing, model training, and evaluation.
 
 ## Projects
 
-### Insurance Charges Analysis
+### [Insurance Charges Prediction](ML%20EDA%201%20(Insurance).ipynb)
 
-Notebook: [ML EDA 1 (Insurance).ipynb](ML%20EDA%201%20(Insurance).ipynb)
+Analyzes demographic and lifestyle factors that influence medical insurance charges.
 
-Explores the factors that influence individual medical insurance charges.
+- Performs EDA and visualizes numerical and categorical features
+- Checks missing values and duplicate records
+- Applies encoding and BMI categorization
+- Standardizes numerical features
+- Uses correlation and chi-square analysis for feature selection
+- Trains and evaluates a Linear Regression model
 
-- Explored numerical and categorical features
-- Visualized distributions and correlations
-- Removed duplicate records and checked for missing values
-- Encoded sex, smoker status, region, and BMI categories
-- Standardized numerical features
-- Used Pearson correlation and chi-square tests for feature selection
-- Exported a prepared dataset to `ml_ready_data.csv`
-- Trained a linear regression model for insurance charges
-
-### Ford Used-Car Price Prediction
-
-Notebook: [EDA_ML_P2.ipynb](EDA_ML_P2.ipynb)
+### [Ford Used-Car Price Prediction](EDA_ML_P2.ipynb)
 
 Predicts used Ford vehicle prices from vehicle specifications.
 
-- Checked and cleaned the dataset
-- Performed EDA with histograms and box plots
-- Applied one-hot encoding and label encoding
-- Standardized numerical features
-- Compared linear regression models using different encoding approaches
-- Evaluated models with R-squared and adjusted R-squared
+- Cleans and explores the Ford dataset
+- Uses histograms, box plots, and relationship plots
+- Compares one-hot encoding and label encoding
+- Standardizes numerical features
+- Evaluates Linear Regression models using R-squared
 
-## Dataset Files
+### [Titanic Passenger Survival](Titanic_EDA_model.ipynb)
+
+Predicts passenger survival using the Titanic dataset provided by Seaborn.
+
+- Removes duplicate and redundant records
+- Handles missing age values
+- Encodes categorical features
+- Compares Logistic Regression, KNN, Naive Bayes, Decision Tree, and SVM models
+- Evaluates results with accuracy, confusion matrices, and classification reports
+
+## Dataset and Files
 
 | File | Description |
 | --- | --- |
 | `ford.csv` | Ford used-car listings |
-| `ml_ready_data.csv` | Preprocessed insurance data ready for model training |
+| `ml_ready_data.csv` | Preprocessed insurance data |
 
-The insurance notebook currently loads `insurance.csv`, so it is documented here as the expected original source for that notebook. The repository currently includes the processed output as `ml_ready_data.csv`.
+The insurance notebook expects `insurance.csv`, but this file is not included in the repository. Add the original dataset to the project root or start the insurance notebook from the section that loads `ml_ready_data.csv`.
 
-## Main Topics Covered
-
-- Exploratory Data Analysis
-- Missing value and duplicate checks
-- Descriptive statistics
-- Histograms, count plots, box plots, and heatmaps
-- Label encoding and one-hot encoding
-- Feature scaling with `StandardScaler`
-- BMI categorization
-- Pearson correlation and chi-square feature analysis
-- Linear regression
-- Train-test splitting
-- R-squared and adjusted R-squared evaluation
-
-## Technologies
+## Tools and Libraries
 
 - Python
 - Jupyter Notebook
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
+- NumPy and Pandas
+- Matplotlib and Seaborn
 - Scikit-learn
 - SciPy
 
 ## Getting Started
 
-### 1. Clone the repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/Debojyoti-hub-tech/ML-Model-Training.git
 cd ML-Model-Training
 ```
 
-### 2. Create and activate a virtual environment
+Create and activate a virtual environment:
 
 ```bash
 python -m venv .venv
-```
-
-Windows:
-
-```bash
 .venv\Scripts\activate
 ```
 
-macOS/Linux:
+Install dependencies:
 
 ```bash
-source .venv/bin/activate
+python -m pip install numpy pandas matplotlib seaborn scipy scikit-learn jupyter
 ```
 
-### 3. Install dependencies
-
-```bash
-pip install numpy pandas matplotlib seaborn scipy scikit-learn jupyter
-```
-
-### 4. Launch Jupyter Notebook
+Open Jupyter Notebook:
 
 ```bash
 jupyter notebook
 ```
-
-Open either notebook and run the cells. Keep the CSV files in the repository root so their relative paths work.
-
-
-**This repository is for practical learning and experimentation. Models and results may evolve as new techniques are added.**
